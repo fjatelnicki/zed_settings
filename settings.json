@@ -1,0 +1,65 @@
+{
+  "icon_theme": "Light Charmed Icons",
+  "agent": {
+    "always_allow_tool_actions": true,
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "claude-sonnet-4-5"
+    },
+    "model_parameters": []
+  },
+  "project_panel": {
+    "hide_hidden": true,
+    "indent_size": 16,
+    "default_width": 100
+  },
+  "telemetry": {
+    "metrics": false,
+    "diagnostics": false
+  },
+  "toolbar": {
+    "selections_menu": false,
+    "breadcrumbs": false,
+    "quick_actions": false
+  },
+  "vim_mode": true,
+  "ui_font_size": 15,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "light",
+    "light": "Gruvbox Light Soft",
+    "dark": "Gruvbox Dark"
+  },
+  "buffer_font_features": { "calt": false },
+  "file_scan_exclusions": ["**/.git", "**/node_modules"],
+  // Remove the < > buttons from the tab bar
+  "tab_bar": {
+    "show": true,
+    "show_nav_history_buttons": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "notification_panel": {
+    "button": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "search": {
+    "button": false
+  },
+  "confirm_quit": true,
+  "terminal": {
+    "detect_venv": {
+      "on": {
+        "directories": [".env", "env", ".venv", "venv"],
+        "activate_script": "default"
+      }
+    }
+  }
+}
