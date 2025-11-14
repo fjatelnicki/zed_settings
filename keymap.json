@@ -2,7 +2,9 @@
   {
     "use_key_equivalents": true,
     "bindings": {
-      "cmd-shift-g": "git_panel::ToggleFocus"
+      "cmd-shift-g": "git_panel::ToggleFocus",
+      "cmd-shift-ctrl-alt-b": "project_panel::CollapseAllEntries",
+      "cmd-,": "zed::OpenSettingsFile"
     }
   },
   {

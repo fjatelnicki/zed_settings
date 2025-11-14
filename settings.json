@@ -2,12 +2,14 @@
   "icon_theme": "Light Charmed Icons",
   "agent": {
     "always_allow_tool_actions": true,
-    "default_profile": "ask",
+    "default_profile": "write",
     "default_model": {
       "provider": "zed.dev",
       "model": "claude-sonnet-4-5"
     },
-    "model_parameters": []
+    "default_width": 100,
+    "model_parameters": [],
+    "button": false
   },
   "project_panel": {
     "hide_hidden": true,
@@ -60,6 +62,10 @@
         "directories": [".env", "env", ".venv", "venv"],
         "activate_script": "default"
       }
-    }
+    },
+    "button": false
+  },
+  "global_lsp_settings": {
+    "button": false
   }
 }
