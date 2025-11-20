@@ -2,7 +2,7 @@
   "icon_theme": "Light Charmed Icons",
   "agent": {
     "always_allow_tool_actions": true,
-    "default_profile": "write",
+    "default_profile": "ask",
     "default_model": {
       "provider": "zed.dev",
       "model": "claude-sonnet-4-5"
@@ -14,7 +14,8 @@
   "project_panel": {
     "hide_hidden": true,
     "indent_size": 16,
-    "default_width": 100
+    "default_width": 100,
+    "hide_root": true
   },
   "telemetry": {
     "metrics": false,
@@ -25,9 +26,9 @@
     "breadcrumbs": false,
     "quick_actions": false
   },
-  "vim_mode": true,
+  "vim_mode": false,
   "ui_font_size": 15,
-  "buffer_font_size": 15,
+  "buffer_font_size": 13,
   "theme": {
     "mode": "light",
     "light": "Gruvbox Light Soft",
@@ -55,6 +56,9 @@
   "search": {
     "button": false
   },
+  "debugger": {
+    "button": false
+  },
   "confirm_quit": true,
   "terminal": {
     "detect_venv": {
@@ -66,6 +70,10 @@
     "button": false
   },
   "global_lsp_settings": {
-    "button": false
+    "button": true
+  },
+  "show_completions_on_input": true,
+  "tabs": {
+    "file_icons": true
   }
 }
